@@ -7,9 +7,9 @@ using System.Threading.Tasks;
 
 namespace ManagmentSystem.Business.Services.Abstracttions
 {
-    internal interface IEmployeeService
+    public interface IEmployeeService
     {
-        Task AddAsyns(EmployeeCreateDto dto);
+        Task AddAsync(EmployeeCreateDto dto);
 
         Task UpdateAsync(EmployeeUpdateDto dto);
 

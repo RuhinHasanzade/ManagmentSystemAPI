@@ -1,0 +1,6 @@
+@ManagmentSystem.Presentation_HostAddress = http://localhost:5046
+
+GET {{ManagmentSystem.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

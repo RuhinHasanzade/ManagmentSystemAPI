@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.AspNetCore.Http;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -13,7 +14,7 @@ namespace ManagmentSystem.Business.Dtos.EmployeeDtos
         public int Age { get; set; }
         public decimal Salary { get; set; }
 
-        public string ImagePath { get; set; } = string.Empty;
+        public IFormFile Image { get; set; } = null!;
 
         public int PositionId { get; set; }
     }

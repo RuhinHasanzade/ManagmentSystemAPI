@@ -1,8 +1,11 @@
 ﻿using AutoMapper;
+using Azure.Core.GeoJson;
 using ManagmentSystem.Business.Dtos.EmployeeDtos;
+using ManagmentSystem.Business.Exceptions;
 using ManagmentSystem.Business.Services.Abstracttions;
 using ManagmentSystem.Core.Entities;
 using ManagmentSystem.Data.Repositories.Abstractions;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,33 +14,82 @@ using System.Threading.Tasks;
 
 namespace ManagmentSystem.Business.Services.Implementations
 {
-    internal class EmployeeService(IEmployeeRepository _repository , IMapper _mapper) : IEmployeeService
+    internal class EmployeeService(IEmployeeRepository _repository , IMapper _mapper , ICloudinaryService _cloudinary) : IEmployeeService
     {
-        public async Task AddAsyns(EmployeeCreateDto dto)
+        public async Task AddAsync(EmployeeCreateDto dto)
         {
             var employee = _mapper.Map<Employee>(dto);
+
+            var imgPath = await _cloudinary.FileCreateAsync(dto.Image);
+
+            employee.ImagePath = imgPath;
+
             await _repository.AddAsync(employee);
             await _repository.SaveChangeAsync();
         }
 
-        public Task DeleteAsync(int id)
+        public async Task DeleteAsync(int id)
         {
-            throw new NotImplementedException();
+            var employee = await _repository.GetByIdAsync(id);
+
+            if(employee == null)
+            {
+                throw new NotFoundException("Employee not found");
+            }
+
+             _repository.Delete(employee);
+             await _repository.SaveChangeAsync();
+
+            await _cloudinary.FileDeleteAsync(employee.ImagePath); 
+
         }
 
-        public Task<List<EmployeeGetDto>> GetAllAsync()
+        public async Task<List<EmployeeGetDto>> GetAllAsync()
         {
-            throw new NotImplementedException();
+            var employees =  await _repository.GetAll().Include(p=> p.Position).ToListAsync();
+
+            var responseEmploye = _mapper.Map<List<EmployeeGetDto>>(employees);
+
+            return responseEmploye;
         }
 
-        public Task<EmployeeGetDto> GetByIdAsync(int id)
+        public async Task<EmployeeGetDto> GetByIdAsync(int id)
         {
-            throw new NotImplementedException();
+            var employee = await _repository.GetByIdAsync(id);
+
+            if (employee == null)
+            {
+                throw new NotFoundException("Employee not found");
+            }
+
+            var responseEmplo = _mapper.Map<EmployeeGetDto>(employee);
+
+            return responseEmplo;
         }
 
-        public Task UpdateAsync(EmployeeUpdateDto dto)
+        public async Task UpdateAsync(EmployeeUpdateDto dto)
         {
-            throw new NotImplementedException();
+            var employee = await _repository.GetByIdAsync(dto.Id);
+
+            if (employee == null)
+            {
+                throw new NotFoundException("Employee not found");
+            }
+
+            employee = _mapper.Map(dto, employee);
+
+
+            if (dto.Image is not null)
+            {
+                await _cloudinary.FileDeleteAsync(employee.ImagePath);
+                var newImgPath = await _cloudinary.FileCreateAsync(dto.Image);
+
+                employee.ImagePath = newImgPath;
+            }
+
+
+            _repository.Update(employee);
+            await _repository.SaveChangeAsync();
         }
     }
 }

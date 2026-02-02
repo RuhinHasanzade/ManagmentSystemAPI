@@ -1,9 +1,11 @@
 ﻿using ManagmentSystem.Core.Entities.Common;
 using ManagmentSystem.Data.Context;
 using ManagmentSystem.Data.Repositories.Abstractions.Generic;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Linq.Expressions;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -42,5 +44,19 @@ namespace ManagmentSystem.Data.Repositories.Implementations.Generic
         {
             _context.Set<T>().Update(entity);
         }
+
+        public async Task<T?> GetEntityAsync(Expression<Func<T,bool>> expression )
+        {
+            var entity = await _context.Set<T>().FirstOrDefaultAsync(expression);
+            return entity;
+        }
+
+
+        public async Task<bool> AnyEntityAsync(Expression<Func<T, bool>> expression)
+        {
+            var entity = await _context.Set<T>().AnyAsync(expression);
+            return entity;
+        }
+
     }
 }
