@@ -1,0 +1,71 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ManagmentSystem.Business.Dtos.ResultDtos;
+
+public class ResultDto
+{
+    public bool IsSucced { get; set; }
+    public int StatusCode { get; set; }
+    public string Message { get; set; } = string.Empty;
+
+    public ResultDto()
+    {
+        IsSucced = true;
+        StatusCode = 200;
+        Message = "SuccessFully";
+    }
+
+    public ResultDto(string message) :this() 
+    {
+        Message = message;
+    }
+
+    public ResultDto(string message , int statusCode) :this(message)
+    {
+        StatusCode = statusCode;
+    }
+
+    public ResultDto(string message , int statusCode , bool isSucced) : this(message , statusCode)
+    {
+        IsSucced=isSucced;
+    }
+
+
+
+}
+
+
+public class ResultDto<T> : ResultDto
+{
+    public T? Data { get; set; }
+
+    public ResultDto()  : base()
+    {
+        
+    }
+
+    public ResultDto(T data) : this()
+    {
+        Data = data;
+    }
+
+    public ResultDto(string message ,  T data)  : base(message) 
+    {
+        Data = data;
+    }
+
+    public ResultDto(string message , int statusCdoe , T data) : base(message , statusCdoe) 
+    {
+        Data = data;
+    }
+
+    public ResultDto(string message, bool isSucced , int statusCdoe, T data)  : base(message , statusCdoe , isSucced)
+    {
+        Data = data;
+    }
+
+}

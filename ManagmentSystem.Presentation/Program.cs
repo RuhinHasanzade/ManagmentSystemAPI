@@ -1,11 +1,13 @@
 using ManagmentSystem.Data.ServiceRegistration;
 using ManagmentSystem.Business.ServiceRegistration;
+using System.Threading.Tasks;
+using ManagmentSystem.Presentation.Middlewares;
 
 namespace ManagmentSystem.Presentation
 {
     public class Program
     {
-        public static void Main(string[] args)
+        public static async Task Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
 
@@ -21,6 +23,8 @@ namespace ManagmentSystem.Presentation
             builder.Services.AddBusinessServices();
 
             var app = builder.Build();
+            
+            app.UseMiddleware<GlobalExceptionHandler>();
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
@@ -32,6 +36,8 @@ namespace ManagmentSystem.Presentation
             app.UseHttpsRedirection();
 
             app.UseAuthorization();
+
+
 
 
             app.MapControllers();

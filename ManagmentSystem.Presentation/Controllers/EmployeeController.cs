@@ -22,22 +22,22 @@ namespace ManagmentSystem.Presentation.Controllers
         [HttpPost]
         public async Task<IActionResult> CreateEmployee([FromForm]EmployeeCreateDto dto)
         {
-             await _service.AddAsync(dto);
-            return Ok("Created");
+            var employee =  await _service.AddAsync(dto);
+            return Ok(employee);
         }
 
         [HttpPut]
         public async Task<IActionResult> UpdateEmployee([FromForm] EmployeeUpdateDto dto)
         {
-            await _service.UpdateAsync(dto);
-            return Ok("Updated");
+            var employee = await _service.UpdateAsync(dto);
+            return Ok(employee);
         }
 
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteEmployee([FromRoute] int id)
         {
-            await _service.DeleteAsync(id);
-            return Ok("Deleted");
+            var employee = await _service.DeleteAsync(id);
+            return Ok(employee);
         }
 
         [HttpGet("{id}")]

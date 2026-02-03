@@ -1,6 +1,7 @@
 ﻿using AutoMapper;
 using Azure.Core.GeoJson;
 using ManagmentSystem.Business.Dtos.EmployeeDtos;
+using ManagmentSystem.Business.Dtos.ResultDtos;
 using ManagmentSystem.Business.Exceptions;
 using ManagmentSystem.Business.Services.Abstracttions;
 using ManagmentSystem.Core.Entities;
@@ -16,7 +17,7 @@ namespace ManagmentSystem.Business.Services.Implementations
 {
     internal class EmployeeService(IEmployeeRepository _repository , IMapper _mapper , ICloudinaryService _cloudinary) : IEmployeeService
     {
-        public async Task AddAsync(EmployeeCreateDto dto)
+        public async Task<ResultDto> AddAsync(EmployeeCreateDto dto)
         {
             var employee = _mapper.Map<Employee>(dto);
 
@@ -26,9 +27,11 @@ namespace ManagmentSystem.Business.Services.Implementations
 
             await _repository.AddAsync(employee);
             await _repository.SaveChangeAsync();
+
+            return new("Created");
         }
 
-        public async Task DeleteAsync(int id)
+        public async Task<ResultDto> DeleteAsync(int id)
         {
             var employee = await _repository.GetByIdAsync(id);
 
@@ -40,20 +43,21 @@ namespace ManagmentSystem.Business.Services.Implementations
              _repository.Delete(employee);
              await _repository.SaveChangeAsync();
 
-            await _cloudinary.FileDeleteAsync(employee.ImagePath); 
+            await _cloudinary.FileDeleteAsync(employee.ImagePath);
 
+            return new("Deleted");
         }
 
-        public async Task<List<EmployeeGetDto>> GetAllAsync()
+        public async Task<ResultDto<List<EmployeeGetDto>>> GetAllAsync()
         {
             var employees =  await _repository.GetAll().Include(p=> p.Position).ToListAsync();
 
             var responseEmploye = _mapper.Map<List<EmployeeGetDto>>(employees);
 
-            return responseEmploye;
+            return new(responseEmploye);
         }
 
-        public async Task<EmployeeGetDto> GetByIdAsync(int id)
+        public async Task<ResultDto<EmployeeGetDto>> GetByIdAsync(int id)
         {
             var employee = await _repository.GetByIdAsync(id);
 
@@ -64,10 +68,10 @@ namespace ManagmentSystem.Business.Services.Implementations
 
             var responseEmplo = _mapper.Map<EmployeeGetDto>(employee);
 
-            return responseEmplo;
+            return new(responseEmplo);
         }
 
-        public async Task UpdateAsync(EmployeeUpdateDto dto)
+        public async Task<ResultDto> UpdateAsync(EmployeeUpdateDto dto)
         {
             var employee = await _repository.GetByIdAsync(dto.Id);
 
@@ -90,6 +94,8 @@ namespace ManagmentSystem.Business.Services.Implementations
 
             _repository.Update(employee);
             await _repository.SaveChangeAsync();
+
+            return new("Updated");
         }
     }
 }

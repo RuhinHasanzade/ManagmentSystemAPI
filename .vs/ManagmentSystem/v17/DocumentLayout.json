@@ -7,12 +7,44 @@
       "RelativeMoniker": "D:0:0:{EA6DA8C5-BDF5-4653-8865-276D80C3B7C1}|ManagmentSystem.Presentation\\ManagmentSystem.Presentation.csproj|solutionrelative:managmentsystem.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EA6DA8C5-BDF5-4653-8865-276D80C3B7C1}|ManagmentSystem.Presentation\\ManagmentSystem.Presentation.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.presentation\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EA6DA8C5-BDF5-4653-8865-276D80C3B7C1}|ManagmentSystem.Presentation\\ManagmentSystem.Presentation.csproj|solutionrelative:managmentsystem.presentation\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EA6DA8C5-BDF5-4653-8865-276D80C3B7C1}|ManagmentSystem.Presentation\\ManagmentSystem.Presentation.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.presentation\\middlewares\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA6DA8C5-BDF5-4653-8865-276D80C3B7C1}|ManagmentSystem.Presentation\\ManagmentSystem.Presentation.csproj|solutionrelative:managmentsystem.presentation\\middlewares\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\exceptions\\alreadyexistexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\exceptions\\alreadyexistexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\abstractions\\ibaseexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\abstractions\\ibaseexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\services\\implementations\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\services\\implementations\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\services\\abstracttions\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\services\\abstracttions\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\services\\abstracttions\\icloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\services\\abstracttions\\icloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\dtos\\employeedtos\\employeecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\dtos\\employeedtos\\employeecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\dtos\\resultdtos\\resultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\dtos\\resultdtos\\resultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA6DA8C5-BDF5-4653-8865-276D80C3B7C1}|ManagmentSystem.Presentation\\ManagmentSystem.Presentation.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.presentation\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA6DA8C5-BDF5-4653-8865-276D80C3B7C1}|ManagmentSystem.Presentation\\ManagmentSystem.Presentation.csproj|solutionrelative:managmentsystem.presentation\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\services\\implementations\\positionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,16 +59,8 @@
       "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\dtos\\employeedtos\\employeeupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\dtos\\employeedtos\\employeecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\dtos\\employeedtos\\employeecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\serviceregistration\\businessserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\serviceregistration\\businessserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\services\\abstracttions\\icloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\services\\abstracttions\\icloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\dtos\\cloudinarydtos\\cloudinaryoptionsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -99,18 +123,6 @@
       "RelativeMoniker": "D:0:0:{EA6DA8C5-BDF5-4653-8865-276D80C3B7C1}|ManagmentSystem.Presentation\\ManagmentSystem.Presentation.csproj|solutionrelative:managmentsystem.presentation\\managmentsystem.presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\services\\abstracttions\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\services\\abstracttions\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\exceptions\\alreadyexistexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\exceptions\\alreadyexistexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|c:\\users\\asus\\source\\repos\\managmentsystem\\managmentsystem.business\\profiles\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05FA6942-ED51-49ED-BEAA-13DBB8FDE17B}|ManagmentSystem.Business\\ManagmentSystem.Business.csproj|solutionrelative:managmentsystem.business\\profiles\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -170,84 +182,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "CloudinaryService.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Implementations\\CloudinaryService.cs",
-              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Services\\Implementations\\CloudinaryService.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Implementations\\CloudinaryService.cs",
-              "RelativeToolTip": "ManagmentSystem.Business\\Services\\Implementations\\CloudinaryService.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAAwBYAAAA+AAAAAAAAAA==",
+              "Title": "IBaseException.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Abstractions\\IBaseException.cs",
+              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Abstractions\\IBaseException.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Abstractions\\IBaseException.cs",
+              "RelativeToolTip": "ManagmentSystem.Business\\Abstractions\\IBaseException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T22:39:32.619Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CloudinaryOptionsDto.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\CloudinaryDtos\\CloudinaryOptionsDto.cs",
-              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\CloudinaryDtos\\CloudinaryOptionsDto.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\CloudinaryDtos\\CloudinaryOptionsDto.cs",
-              "RelativeToolTip": "ManagmentSystem.Business\\Dtos\\CloudinaryDtos\\CloudinaryOptionsDto.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T22:37:52.25Z"
+              "WhenOpened": "2026-02-03T19:23:29.926Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Presentation\\Middlewares\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "ManagmentSystem.Presentation\\Middlewares\\GlobalExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Presentation\\Middlewares\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "ManagmentSystem.Presentation\\Middlewares\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwCAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T18:56:34.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\ResultDtos\\ResultDto.cs",
+              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\ResultDtos\\ResultDto.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\ResultDtos\\ResultDto.cs",
+              "RelativeToolTip": "ManagmentSystem.Business\\Dtos\\ResultDtos\\ResultDto.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T18:26:13.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "EmployeeController.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Presentation\\Controllers\\EmployeeController.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Presentation\\Controllers\\EmployeeController.cs",
               "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Presentation\\Controllers\\EmployeeController.cs",
               "RelativeToolTip": "ManagmentSystem.Presentation\\Controllers\\EmployeeController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBUAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCQAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-01T19:31:25.949Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "PositionGetDto.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionGetDto.cs",
-              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionGetDto.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionGetDto.cs",
-              "RelativeToolTip": "ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionGetDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T20:34:30.829Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "PositionUpdateDto.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionUpdateDto.cs",
-              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionUpdateDto.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionUpdateDto.cs",
-              "RelativeToolTip": "ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionUpdateDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T20:35:20.332Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "EmployeeService.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Implementations\\EmployeeService.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\Services\\Implementations\\EmployeeService.cs",
               "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Implementations\\EmployeeService.cs",
               "RelativeToolTip": "ManagmentSystem.Business\\Services\\Implementations\\EmployeeService.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAkwE8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCUAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T08:29:17.209Z"
+              "WhenOpened": "2026-01-29T08:29:17.209Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
               "Title": "PositionService.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Implementations\\PositionService.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\Services\\Implementations\\PositionService.cs",
@@ -265,14 +269,14 @@
               "RelativeDocumentMoniker": "ManagmentSystem.Presentation\\Program.cs",
               "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Presentation\\Program.cs",
               "RelativeToolTip": "ManagmentSystem.Presentation\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-01T19:27:03.534Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 7,
               "Title": "ICloudinaryService.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Abstracttions\\ICloudinaryService.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\Services\\Abstracttions\\ICloudinaryService.cs",
@@ -280,11 +284,12 @@
               "RelativeToolTip": "ManagmentSystem.Business\\Services\\Abstracttions\\ICloudinaryService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T22:49:42.687Z"
+              "WhenOpened": "2026-02-01T22:49:42.687Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "IRepositry.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\Repositories\\Abstractions\\Generic\\IRepositry.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\Repositories\\Abstractions\\Generic\\IRepositry.cs",
@@ -296,7 +301,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 14,
               "Title": "BusinessServiceRegistration.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\ServiceRegistration\\BusinessServiceRegistration.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\ServiceRegistration\\BusinessServiceRegistration.cs",
@@ -308,7 +313,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "EmployeeCreateDto.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\EmployeeDtos\\EmployeeCreateDto.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\EmployeeDtos\\EmployeeCreateDto.cs",
@@ -316,11 +321,12 @@
               "RelativeToolTip": "ManagmentSystem.Business\\Dtos\\EmployeeDtos\\EmployeeCreateDto.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T08:14:08.048Z"
+              "WhenOpened": "2026-01-29T08:14:08.048Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 13,
               "Title": "EmployeeUpdateDto.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\EmployeeDtos\\EmployeeUpdateDto.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\EmployeeDtos\\EmployeeUpdateDto.cs",
@@ -332,7 +338,94 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 3,
+              "Title": "AlreadyExistException.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Exceptions\\AlreadyExistException.cs",
+              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Exceptions\\AlreadyExistException.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Exceptions\\AlreadyExistException.cs",
+              "RelativeToolTip": "ManagmentSystem.Business\\Exceptions\\AlreadyExistException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T20:57:44.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "ManagmentSystem.Business\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T19:08:44.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PositionUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionUpdateDto.cs",
+              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionUpdateDto.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionUpdateDto.cs",
+              "RelativeToolTip": "ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T20:35:20.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PositionGetDto.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionGetDto.cs",
+              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionGetDto.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionGetDto.cs",
+              "RelativeToolTip": "ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionGetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T20:34:30.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CloudinaryOptionsDto.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\CloudinaryDtos\\CloudinaryOptionsDto.cs",
+              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\CloudinaryDtos\\CloudinaryOptionsDto.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\CloudinaryDtos\\CloudinaryOptionsDto.cs",
+              "RelativeToolTip": "ManagmentSystem.Business\\Dtos\\CloudinaryDtos\\CloudinaryOptionsDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T22:37:52.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Abstracttions\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Services\\Abstracttions\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Abstracttions\\IEmployeeService.cs",
+              "RelativeToolTip": "ManagmentSystem.Business\\Services\\Abstracttions\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T08:12:58.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CloudinaryService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Implementations\\CloudinaryService.cs",
+              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Services\\Implementations\\CloudinaryService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Implementations\\CloudinaryService.cs",
+              "RelativeToolTip": "ManagmentSystem.Business\\Services\\Implementations\\CloudinaryService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T22:39:32.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
               "Title": "Repository.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\Repositories\\Implementations\\Generic\\Repository.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\Repositories\\Implementations\\Generic\\Repository.cs",
@@ -344,7 +437,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 29,
               "Title": "ManagmentSystem.Presentation.csproj",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Presentation\\ManagmentSystem.Presentation.csproj",
               "RelativeDocumentMoniker": "ManagmentSystem.Presentation\\ManagmentSystem.Presentation.csproj",
@@ -356,7 +449,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 27,
               "Title": "ManagmentSystem.Business.csproj",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\ManagmentSystem.Business.csproj",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\ManagmentSystem.Business.csproj",
@@ -368,7 +461,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 28,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\Context\\AppDbContext.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\Context\\AppDbContext.cs",
@@ -380,7 +473,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 23,
               "Title": "EmployeeGetDto.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\EmployeeDtos\\EmployeeGetDto.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\EmployeeDtos\\EmployeeGetDto.cs",
@@ -392,7 +485,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
               "Title": "Position.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Core\\Entities\\Position.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Core\\Entities\\Position.cs",
@@ -404,7 +497,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 16,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Presentation\\appsettings.json",
               "RelativeDocumentMoniker": "ManagmentSystem.Presentation\\appsettings.json",
@@ -416,7 +509,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 26,
               "Title": "PositionCreateDto.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionCreateDto.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\Dtos\\PositionDtos\\PositionCreateDto.cs",
@@ -428,7 +521,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 18,
               "Title": "Employee.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Core\\Entities\\Employee.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Core\\Entities\\Employee.cs",
@@ -440,7 +533,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 24,
               "Title": "IPositionService.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Abstracttions\\IPositionService.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\Services\\Abstracttions\\IPositionService.cs",
@@ -452,7 +545,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 25,
               "Title": "PositionController.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Presentation\\Controllers\\PositionController.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Presentation\\Controllers\\PositionController.cs",
@@ -464,43 +557,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "IEmployeeService.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Abstracttions\\IEmployeeService.cs",
-              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Services\\Abstracttions\\IEmployeeService.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Services\\Abstracttions\\IEmployeeService.cs",
-              "RelativeToolTip": "ManagmentSystem.Business\\Services\\Abstracttions\\IEmployeeService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T08:12:58.401Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "AlreadyExistException.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Exceptions\\AlreadyExistException.cs",
-              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Exceptions\\AlreadyExistException.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Exceptions\\AlreadyExistException.cs",
-              "RelativeToolTip": "ManagmentSystem.Business\\Exceptions\\AlreadyExistException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T20:57:44.307Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "NotFoundException.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Exceptions\\NotFoundException.cs",
-              "RelativeDocumentMoniker": "ManagmentSystem.Business\\Exceptions\\NotFoundException.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Exceptions\\NotFoundException.cs",
-              "RelativeToolTip": "ManagmentSystem.Business\\Exceptions\\NotFoundException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T19:08:44.109Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 30,
               "Title": "EmployeeProfile.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Profiles\\EmployeeProfile.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\Profiles\\EmployeeProfile.cs",
@@ -512,7 +569,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 31,
               "Title": "PositionProfile.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Business\\Profiles\\PositionProfile.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Business\\Profiles\\PositionProfile.cs",
@@ -524,7 +581,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 32,
               "Title": "ManagmentSystem.Core.csproj",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Core\\ManagmentSystem.Core.csproj",
               "RelativeDocumentMoniker": "ManagmentSystem.Core\\ManagmentSystem.Core.csproj",
@@ -536,7 +593,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 33,
               "Title": "DataAccessServiceRegistration.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\ServiceRegistration\\DataAccessServiceRegistration.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\ServiceRegistration\\DataAccessServiceRegistration.cs",
@@ -548,7 +605,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 34,
               "Title": "IPositionRepository.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\Repositories\\Abstractions\\IPositionRepository.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\Repositories\\Abstractions\\IPositionRepository.cs",
@@ -560,7 +617,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 37,
               "Title": "PositionRepository.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\Repositories\\Implementations\\PositionRepository.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\Repositories\\Implementations\\PositionRepository.cs",
@@ -572,7 +629,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 42,
               "Title": "20260201200551_init.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\Migrations\\20260201200551_init.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\Migrations\\20260201200551_init.cs",
@@ -584,7 +641,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 38,
               "Title": "PositionConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\Configuration\\PositionConfiguration.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\Configuration\\PositionConfiguration.cs",
@@ -596,7 +653,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 36,
               "Title": "EmployeeRepository.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\Repositories\\Implementations\\EmployeeRepository.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\Repositories\\Implementations\\EmployeeRepository.cs",
@@ -608,7 +665,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 35,
               "Title": "IEmployeeRepository.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\Repositories\\Abstractions\\IEmployeeRepository.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\Repositories\\Abstractions\\IEmployeeRepository.cs",
@@ -620,7 +677,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 40,
               "Title": "EmployeeConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\Configuration\\EmployeeConfiguration.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\Configuration\\EmployeeConfiguration.cs",
@@ -632,7 +689,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 39,
               "Title": "ManagmentSystem.Data.csproj",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Data\\ManagmentSystem.Data.csproj",
               "RelativeDocumentMoniker": "ManagmentSystem.Data\\ManagmentSystem.Data.csproj",
@@ -644,7 +701,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 41,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ManagmentSystem\\ManagmentSystem.Core\\Entities\\Common\\BaseEntity.cs",
               "RelativeDocumentMoniker": "ManagmentSystem.Core\\Entities\\Common\\BaseEntity.cs",

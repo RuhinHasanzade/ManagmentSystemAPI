@@ -1,4 +1,5 @@
 ﻿using ManagmentSystem.Business.Dtos.EmployeeDtos;
+using ManagmentSystem.Business.Dtos.ResultDtos;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,12 +10,12 @@ namespace ManagmentSystem.Business.Services.Abstracttions
 {
     public interface IEmployeeService
     {
-        Task AddAsync(EmployeeCreateDto dto);
+        Task<ResultDto> AddAsync(EmployeeCreateDto dto);
 
-        Task UpdateAsync(EmployeeUpdateDto dto);
+        Task<ResultDto> UpdateAsync(EmployeeUpdateDto dto);
 
-        Task DeleteAsync(int id);
-        Task<List<EmployeeGetDto>> GetAllAsync();
-        Task<EmployeeGetDto> GetByIdAsync(int id);
+        Task<ResultDto> DeleteAsync(int id);
+        Task<ResultDto<List<EmployeeGetDto>>> GetAllAsync();
+        Task<ResultDto<EmployeeGetDto>> GetByIdAsync(int id);
     }
 }
